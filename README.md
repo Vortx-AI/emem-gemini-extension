@@ -19,14 +19,14 @@ gemini extensions list
 gemini mcp list
 ```
 
-The extension connects Gemini CLI to the public Streamable HTTP endpoint at `https://emem.dev/mcp`. The endpoint advertises the compact 16-tool core surface. Use `emem_tools` to discover capabilities beyond that core surface.
+The extension connects Gemini CLI to the public Streamable HTTP endpoint at `https://emem.dev/mcp`. The endpoint advertises the 18-tool core surface. OAuth sign-in on first use. Use `emem_tools` to discover capabilities beyond that core surface.
 
-Reads require no API key, account, or token. Writes do not use an API key either. A caller that writes must generate and retain its own Ed25519 keypair, then provide a signed `attester` block with the request. emem signs read receipts separately so they can be verified offline.
+All MCP endpoints need a signed-in emem account. The host signs you in through OAuth on first use, or you can send an API key as Authorization: Bearer emk_... (made at https://emem.dev/account/connect). emem signs read receipts separately so they can be verified offline.
 
 ## Details
 
 - Name: emem
-- Version: 2.4.0
+- Version: 2.4.8
 - Website: https://emem.dev
 - Documentation: https://emem.dev/agents.md
 - Tags: a2a-protocol, earth-observation, long-running-agents, long-term-memory, mcp, multi-agent, shared-memory, substrate, world-models
